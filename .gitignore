@@ -1,0 +1,15 @@
+.vs/
+bin/
+obj/
+publish/
+*.user
+*.suo
+*.cache
+*.log
+*.pdb
+*.exe
+*.dll
+*.deps.json
+*.runtimeconfig.json
+*.apphost
+*.tsbuildinfo
